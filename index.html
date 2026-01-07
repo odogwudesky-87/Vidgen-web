@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Vidgen — Image to Talking Video</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Vidgen</h1>
+      <p>Turn images into talking videos — any language</p>
+    </header>
+
+    <main>
+      <div class="card">
+        <label class="upload-box">
+          <input type="file" id="imageInput" accept="image/*" hidden />
+          <span id="uploadText">Upload an image</span>
+        </label>
+
+        <select id="language">
+          <option value="">Select language</option>
+          <option>English</option>
+          <option>French</option>
+          <option>Spanish</option>
+          <option>Arabic</option>
+          <option>Yoruba</option>
+          <option>Hausa</option>
+          <option>Igbo</option>
+        </select>
+
+        <button id="generateBtn">Generate Video</button>
+      </div>
+
+      <div class="preview hidden" id="preview">
+        <div class="loader"></div>
+        <p>Generating talking video...</p>
+      </div>
+    </main>
+
+    <footer>
+      <p>Vidgen © 2026 — No refunds</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
